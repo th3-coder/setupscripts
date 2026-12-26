@@ -1,0 +1,1 @@
+rsync -avz --backup --backup-dir="/home/server/HomeServer_backup" --delete -e "/usr/bin/ssh -T -p 22" "/c/Users/haydo/HomeServer/" "server@192.168.0.10:/home/server/HomeServer/"
